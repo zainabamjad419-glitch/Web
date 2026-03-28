@@ -1,0 +1,51 @@
+body {
+  font-family: 'Comic Sans MS', cursive, sans-serif;
+  background: #ffe4e1;
+  text-align: center;
+  padding: 50px;
+}
+
+.container {
+  background: #fff0f5;
+  border-radius: 25px;
+  padding: 30px;
+  max-width: 400px;
+  margin: auto;
+  box-shadow: 0 0 25px rgba(0,0,0,0.1);
+}
+
+h1 {
+  color: #ff1493;
+}
+
+#cat-meme {
+  width: 250px;
+  border-radius: 20px;
+  margin: 20px 0;
+}
+
+button {
+  padding: 15px 30px;
+  border-radius: 15px;
+  border: none;
+  font-size: 18px;
+  cursor: pointer;
+  margin: 20px;
+  transition: all 0.3s ease;
+}
+
+#yes-btn {
+  background: #ff69b4;
+  color: white;
+}
+
+#no-btn {
+  background: #ffc0cb;
+  color: white;
+}
+
+footer {
+  margin-top: 30px;
+  font-size: 14px;
+  color: #ff1493;
+}
